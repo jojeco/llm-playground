@@ -1,0 +1,15 @@
+{
+  "name": "llm-playground",
+  "version": "1.0.0",
+  "description": "Side-by-side LLM comparison tool for JojeCo lab models",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
