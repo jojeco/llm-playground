@@ -1,0 +1,16 @@
+services:
+  llm-playground:
+    build: .
+    container_name: llm-playground
+    restart: unless-stopped
+    ports:
+      - "3500:3500"
+    environment:
+      - LITELLM_URL=http://192.168.50.13:4000
+      - LITELLM_KEY=sk-Lmpz0ooB3bB5V2JC2S5lRQ
+    networks:
+      - lab
+
+networks:
+  lab:
+    external: true
