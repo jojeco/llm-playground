@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Playground — JojeCo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">⚡ LLM Playground</div>
+    <div class="header-right">
+      <label class="sys-label">System:</label>
+      <input id="system-prompt" type="text" placeholder="You are a helpful assistant." value="You are a helpful assistant.">
+    </div>
+  </header>
+
+  <main>
+    <section class="pane" id="pane-a">
+      <div class="pane-header">
+        <select id="model-a" class="model-select"></select>
+        <div class="pane-meta" id="meta-a"></div>
+      </div>
+      <div class="response" id="response-a"></div>
+    </section>
+
+    <section class="pane" id="pane-b">
+      <div class="pane-header">
+        <select id="model-b" class="model-select"></select>
+        <div class="pane-meta" id="meta-b"></div>
+      </div>
+      <div class="response" id="response-b"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="input-area">
+      <textarea id="prompt" placeholder="Enter your prompt…" rows="3"></textarea>
+      <div class="input-buttons">
+        <button id="send-btn" onclick="sendPrompt()">Send</button>
+        <button id="clear-btn" onclick="clearAll()">Clear</button>
+      </div>
+    </div>
+    <div id="status" class="status"></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
