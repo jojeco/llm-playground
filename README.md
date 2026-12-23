@@ -23,7 +23,8 @@ Built as part of the [JojeCo home lab](https://jojeco.github.io) AI infrastructu
 ## Setup
 
 ```bash
-# With Docker
+# With Docker: put your LiteLLM key in a private .env file first
+echo "LITELLM_KEY=your-key" > .env
 docker compose up -d
 
 # Local dev
