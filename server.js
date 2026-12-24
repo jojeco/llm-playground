@@ -8,7 +8,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const app = express();
 const PORT = process.env.PORT || 3500;
 const LITELLM = process.env.LITELLM_URL || "http://192.168.50.13:4000";
-const LITELLM_KEY = process.env.LITELLM_KEY || "sk-Lmpz0ooB3bB5V2JC2S5lRQ";
+const LITELLM_KEY = process.env.LITELLM_KEY;
 
 app.use(express.json());
 app.use(express.static(join(__dirname, "public")));
